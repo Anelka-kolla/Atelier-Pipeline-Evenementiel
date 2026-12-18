@@ -1,8 +1,8 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** :  Anelka
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : https://github.com/Anelka-kolla/Atelier-Pipeline-Evenementiel
 
 <!-- Un tableau par rôle, séparés par un titre : chacun ne modifie que le sien, sans conflit avec les autres. -->
 
