@@ -10,7 +10,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @nguyenngocuyenchi | API | NGUYEN Ngoc Uyen Chi |
 
 ### Rôle 2 — Worker
 
