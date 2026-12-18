@@ -22,7 +22,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @arielleras | Plateforme | Rasoloarimanana Malalasoa |
 
 ### Rôle 4 — CI & Ops
 
