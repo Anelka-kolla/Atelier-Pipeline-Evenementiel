@@ -10,13 +10,13 @@ Worker
 
 | PR | Titre | Issue fermée |
 |---|---|---|
-| _(cette PR)_ | chore(team): add hlgval as Worker | Refs #1 |
+| #5 (mergée) | chore(team): add hlgval as Worker | Refs #2 |
 
 ## Les reviews que j'ai faites
 
 | PR relue | Ce que j'ai vérifié / proposé |
 |---|---|
-| _(à compléter en séquence 1)_ | |
+| #6 | Inscription CI & Ops (`@Anelka-kolla`) : vérifié les 2 lignes du bloc « Rôle 4 » dans CODEOWNERS, que seule ma ligne était modifiée dans EQUIPE.md (sans chevrons `< >`), et la cohérence de `Refs #2`. Rien à changer sur le fond. |
 
 ## Une difficulté rencontrée et comment je l'ai résolue
 
