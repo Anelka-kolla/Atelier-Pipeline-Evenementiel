@@ -16,7 +16,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @hlgval | Worker | Hippolyte Vallata |
 
 ### Rôle 3 — Plateforme
 
